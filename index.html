@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Free Unit Converter Online | UnitPro Converter</title>
+  <meta name="description" content="Convert units instantly with UnitPro Converter. Fast, accurate, and free online tool for length, weight, temperature, time, and data.">
+  <meta name="author" content="Shaurya Pratap Verma">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%233b82f6'/%3E%3Ctext x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-weight='bold'%3EU%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <i class="fas fa-exchange-alt"></i>
+        <span>UnitPro Converter</span>
+      </div>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
+
+  <!-- Top Banner Ad (Placeholder) -->
+  <div class="ad-container top-banner">
+    <div class="ad-placeholder">
+      <!-- Google AdSense Ad Slot -->
+      <p><i class="fas fa-ad"></i> Advertisement Space — 728x90</p>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <div class="container grid-2col">
+      <!-- Converter Card -->
+      <div class="converter-card card">
+        <div class="hero-tag">
+          <h1>Fast & Free Unit Converter</h1>
+          <p>Accurate conversions for length, weight, temperature, time & data. Instant results, no reload.</p>
+        </div>
+        <div class="converter-widget">
+          <div class="form-group">
+            <label><i class="fas fa-tachometer-alt"></i> Category</label>
+            <select id="categorySelect" class="select-input">
+              <option value="length">Length</option>
+              <option value="weight">Weight</option>
+              <option value="temperature">Temperature</option>
+              <option value="time">Time</option>
+              <option value="data">Data (MB/GB/TB)</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label><i class="fas fa-arrow-right"></i> From</label>
+              <select id="fromUnit" class="select-input"></select>
+            </div>
+            <div class="form-group">
+              <label><i class="fas fa-arrow-left"></i> To</label>
+              <select id="toUnit" class="select-input"></select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-calculator"></i> Value</label>
+            <input type="number" id="inputValue" class="input-field" placeholder="Enter value" step="any">
+          </div>
+          <div class="result-area">
+            <span><i class="fas fa-equals"></i> Result: </span>
+            <strong id="resultValue">0</strong>
+            <span id="resultUnit"></span>
+          </div>
+          <div id="errorMsg" class="error-message"></div>
+          <div class="btn-group">
+            <button id="resetBtn" class="btn btn-reset"><i class="fas fa-undo-alt"></i> Reset</button>
+            <div class="cta-buttons">
+              <a href="about.html" class="btn btn-outline">Learn More</a>
+              <a href="contact.html" class="btn btn-primary">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar Ad -->
+      <aside class="sidebar-ad card">
+        <div class="ad-placeholder vertical">
+          <!-- Google AdSense Ad Slot (Sidebar) -->
+          <i class="fas fa-ad"></i>
+          <p>Advertisement — 300x250</p>
+          <p>Your ad here</p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- In-Content Ad -->
+    <div class="container incontent-ad">
+      <div class="ad-placeholder">
+        <!-- Google AdSense In-Content Ad Slot -->
+        <p><i class="fas fa-ad"></i> In-Content Advertisement | Responsive Ad Unit</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bottom Ad -->
+  <div class="ad-container bottom-ad">
+    <div class="ad-placeholder">
+      <!-- Google AdSense Footer Ad Slot -->
+      <p><i class="fas fa-ad"></i> Footer Advertisement — 970x90</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <i class="fas fa-exchange-alt"></i> UnitPro Converter
+        <p>Fast, accurate & completely free unit conversion tool.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+      <div class="footer-meta">
+        <p>Created by Shaurya Pratap Verma</p>
+        <p><i class="fas fa-envelope"></i> support.unitpro231@gmail.com</p>
+        <p>© 2026 UnitPro Converter. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
